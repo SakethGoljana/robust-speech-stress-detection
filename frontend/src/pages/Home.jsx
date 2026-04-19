@@ -9,9 +9,11 @@ const Home = () => {
   const [error, setError] = useState('');
   const [history, setHistory] = useState([]);
   
+  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+
   const fetchHistory = async () => {
     try {
-      const res = await axios.get('http://localhost:5000/api/predictions');
+      const res = await axios.get(`${API_URL}/api/predictions`);
       if (res.data.success) {
         setHistory(res.data.data);
       }
@@ -48,7 +50,7 @@ const Home = () => {
     setError('');
 
     try {
-      const response = await axios.post('http://localhost:5000/api/upload-audio', formData, {
+      const response = await axios.post(`${API_URL}/api/upload-audio`, formData, {
         headers: {
           'Content-Type': 'multipart/form-data',
         },
