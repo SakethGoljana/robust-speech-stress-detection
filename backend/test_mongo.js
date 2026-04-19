@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 // Try with family: 4
-mongoose.connect('mongodb+srv://sd:sd@sd.bwm8tqu.mongodb.net/?appName=sd', {
+mongoose.connect('', {
   family: 4,
 }).then(() => {
   console.log('Connected with family 4');
