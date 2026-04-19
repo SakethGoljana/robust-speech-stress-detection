@@ -1,0 +1,31 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Python virtual environment
+venv/
+ml-model/venv/
+.env
+ml-model/.env
+backend/.env
+
+# Data and large files
+data/
+ml-model/data/
+ml-model/uploads/
+ml-model/processed/
+
+# Cache and temporary files
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+
+# Build outputs
+frontend/dist/
+build/
+
+# Local logs
+logs/
+*.log

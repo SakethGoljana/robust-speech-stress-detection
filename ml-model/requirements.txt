@@ -1,0 +1,13 @@
+flask
+flask-cors
+werkzeug
+numpy
+pandas
+librosa
+torch
+torchaudio
+kaggle
+scikit-learn
+tqdm
+soundfile
+python-dotenv
